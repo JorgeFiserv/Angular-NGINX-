@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en" ng-app="app">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AngularJS CRUD</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body ng-controller="MainController as vm">
+    <div class="container">
+      <h1>Users</h1>
+
+      <ul>
+        <li ng-repeat="user in vm.users">
+          <span class="user-name">{{ user.name }}</span>
+        </li>
+      </ul>
+    </div>
+    <!-- AngularJS -->
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+    <!-- App -->
+    <script src="app.js"></script>
+    <script src="services.js"></script>
+    </div>
+  </body>
+</html>
